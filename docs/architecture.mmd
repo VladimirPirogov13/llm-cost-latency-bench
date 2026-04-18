@@ -1,0 +1,12 @@
+flowchart LR
+    Tasks[tasks.jsonl] --> Runner
+    Runner --> Providers
+    subgraph Providers
+      Offline[Offline<br/>fixture replay]
+      Anthropic[Anthropic<br/>Haiku 4.5]
+      Gemini[Google<br/>Flash-Lite 3.1]
+    end
+    Providers --> Scorer[Scorer<br/>substring + latency]
+    Pricing[pricing.py] --> Scorer
+    Scorer --> Report[Markdown report]
+    Report --> Out[reports/YYYY-MM-DD.md]

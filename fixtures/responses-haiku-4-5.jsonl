@@ -1,0 +1,8 @@
+{"task_id": "t01-classify-sentiment", "model_id": "haiku-4-5", "output": "negative", "latency_ms": 320, "tokens_in": 52, "tokens_out": 2}
+{"task_id": "t02-classify-intent", "model_id": "haiku-4-5", "output": "refund", "latency_ms": 295, "tokens_in": 64, "tokens_out": 2}
+{"task_id": "t03-extract-entities", "model_id": "haiku-4-5", "output": "{\"company\": \"OpenAI\", \"amount_usd\": 20000000000}", "latency_ms": 410, "tokens_in": 72, "tokens_out": 20}
+{"task_id": "t04-extract-date", "model_id": "haiku-4-5", "output": "2026-04-17", "latency_ms": 280, "tokens_in": 48, "tokens_out": 12}
+{"task_id": "t05-translate-en-ru", "model_id": "haiku-4-5", "output": "Быстрая бурая лиса прыгает через ленивую собаку.", "latency_ms": 520, "tokens_in": 44, "tokens_out": 32}
+{"task_id": "t06-rewrite-tone", "model_id": "haiku-4-5", "output": "I apologize, but I will be delayed again today.", "latency_ms": 360, "tokens_in": 42, "tokens_out": 14}
+{"task_id": "t07-sql-select", "model_id": "haiku-4-5", "output": "SELECT COUNT(DISTINCT user_id) FROM events WHERE event_date = '2026-04-17';", "latency_ms": 380, "tokens_in": 40, "tokens_out": 26}
+{"task_id": "t08-summarise", "model_id": "haiku-4-5", "output": "Anthropic launched Claude Opus 4.7 and previewed Mythos while expanding Claude Code with /effort, /ultrareview and an Auto mode.", "latency_ms": 490, "tokens_in": 96, "tokens_out": 34}

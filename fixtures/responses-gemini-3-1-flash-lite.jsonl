@@ -1,0 +1,8 @@
+{"task_id": "t01-classify-sentiment", "model_id": "gemini-3-1-flash-lite", "output": "Negative", "latency_ms": 140, "tokens_in": 52, "tokens_out": 2}
+{"task_id": "t02-classify-intent", "model_id": "gemini-3-1-flash-lite", "output": "refund", "latency_ms": 125, "tokens_in": 64, "tokens_out": 2}
+{"task_id": "t03-extract-entities", "model_id": "gemini-3-1-flash-lite", "output": "{\"company\": \"OpenAI\", \"amount_usd\": 20000000000}", "latency_ms": 180, "tokens_in": 72, "tokens_out": 20}
+{"task_id": "t04-extract-date", "model_id": "gemini-3-1-flash-lite", "output": "2026-04-17", "latency_ms": 130, "tokens_in": 48, "tokens_out": 12}
+{"task_id": "t05-translate-en-ru", "model_id": "gemini-3-1-flash-lite", "output": "Быстрая коричневая лиса перепрыгивает через ленивую собаку.", "latency_ms": 210, "tokens_in": 44, "tokens_out": 32}
+{"task_id": "t06-rewrite-tone", "model_id": "gemini-3-1-flash-lite", "output": "My apologies — I will be running late to today's meeting.", "latency_ms": 160, "tokens_in": 42, "tokens_out": 16}
+{"task_id": "t07-sql-select", "model_id": "gemini-3-1-flash-lite", "output": "SELECT COUNT(DISTINCT user_id) AS unique_users FROM events WHERE DATE(event_ts) = '2026-04-17';", "latency_ms": 170, "tokens_in": 40, "tokens_out": 30}
+{"task_id": "t08-summarise", "model_id": "gemini-3-1-flash-lite", "output": "Anthropic shipped Claude Opus 4.7 and a Mythos security preview alongside new Claude Code tools.", "latency_ms": 220, "tokens_in": 96, "tokens_out": 28}
